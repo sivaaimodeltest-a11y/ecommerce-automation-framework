@@ -4,7 +4,7 @@ module.exports = defineConfig({
   testDir: './tests',
   reporter: [['list'], ['allure-playwright']],
   use: {
-    headless: true,
+    headless: false,
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
     trace: 'on-first-retry'
